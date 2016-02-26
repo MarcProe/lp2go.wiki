@@ -1,6 +1,12 @@
-Welcome to the lp2go wiki!
+# Welcome to the lp2go wiki!
 
-USB Compatibility
+## USB Compatibility
+
+To check generell USB OTG Support, check http://www.gsmarena.com.
+
+Under COMMS, USB the entry USB-Host has to be present.
+
+![](https://i.imgur.com/ApzN0u5.png)
 
 |   |Revolution|OPLinkMini|CC3D|   |
 |---|---|---|---|---|
