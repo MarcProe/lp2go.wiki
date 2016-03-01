@@ -1,5 +1,9 @@
 # Welcome to the lp2go wiki!
 
+## Releases
+
+### [[0.2.4_α]]
+
 ## USB Compatibility
 
 To check generell USB OTG Support, check http://www.gsmarena.com.
