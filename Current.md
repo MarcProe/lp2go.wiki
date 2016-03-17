@@ -1,6 +1,4 @@
-# Alpha Test 0.2.4_α
-
-**_!!!Uninstall any previous version!!!_**
+# Alpha Test
 
 **_Consider all this ALPHA code. It may not work at all._**
 
