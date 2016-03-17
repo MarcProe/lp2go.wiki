@@ -13,7 +13,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 * Be sure to have the latest version installed. You can see the version in the "About" screen. Latest Version is mentioned on this page, under "Code".
 
 ## Code
-* Milestone: [0.2.4_α](https://github.com/MarcProe/lp2go/milestones/0.2.4_%CE%B1)
+* Milestone: [0.2.5_α](https://github.com/MarcProe/lp2go/milestones/0.2.5_%CE%B1)
 * Playstore Releases: 
  * ~~01. Mar 2016 - 19:00: _0.2.4.1_~~
  * ~~01. Mar 2016 - 22:47: _0.2.4.2_~~
