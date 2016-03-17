@@ -37,7 +37,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 ## Compatibility
 * Device compatibility: Minimum API 16 (Jelly Bean [4.1 - 4.3], KitKat [4.4], Lollipop [5.0 - 5.1], Marshmallow [6.0])
  * Tested with 19 and 22.
-* Librepilot compatibility: 15.09
+* Librepilot compatibility: 15.09 and LP76 branch (set this on the settings dialog)
 
 ## Features
 
