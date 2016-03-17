@@ -30,7 +30,8 @@ _**This program is free software: you can redistribute it and/or modify it under
  * ~~13. Mar 2016 - 22:40: _0.2.4.24_~~
  * ~~15. Mar 2016 - 08:40: _0.2.4.25_~~
  * ~~15. Mar 2016 - 22:30: _0.2.4.27_~~
- * 16. Mar 2016 - 12:00: _0.2.5.0_
+ * ~~16. Mar 2016 - 12:00: _0.2.5.0_~~
+ * 16. Mar 2016 - 22:00: _0.2.5.2_
 
 
 ## Compatibility
