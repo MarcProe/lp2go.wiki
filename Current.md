@@ -66,7 +66,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 * Tap "Capacity" to set a battery capacity. This is saved to the FC, but not persistent (lost after reboot).
 * Tap "Cells" to set battery cells. This is saved to the FC, but not persistent (lost after reboot).
 * Tap "Altitude" to set Altitude offset. [~~(#11)~~](https://github.com/MarcProe/lp2go/issues/11)
-* Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algroithms before you use them. Some are experimental.** #22 #23
+* Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algroithms before you use them. Some are experimental.** [#22](https://github.com/MarcProe/lp2go/issues/22) [#23](https://github.com/MarcProe/lp2go/issues/23)
 
 ### Current GPS Position on google map
 * Map shows last 5 positions of UAV.
