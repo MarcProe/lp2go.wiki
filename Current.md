@@ -89,13 +89,15 @@ _**This program is free software: you can redistribute it and/or modify it under
 
 ### PID Tuning
 
-* Upload new PID is not yet implemented.
+* Uploaded PID are not persistent and will be lost after the FC reboots.
 
 It loads always the currently selected Bank. Bank number is indicated to the lower right.
 
 After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
 
 You can only change numbers if you unlock the row via the lock-button. At the moment you cannot enter numbers directly via soft-keyboard (will come). The sliders are set to "slow motion", which means that you can either grab the slider and slide it fast, or tap on the far ends to make minimal changes.
+
+Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
 
 ***
 
