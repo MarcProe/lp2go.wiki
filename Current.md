@@ -35,13 +35,14 @@ _**This program is free software: you can redistribute it and/or modify it under
  * ~~17. Mar 2016 - 22:00: _0.2.5.3_~~
  * ~~19. Mar 2016 - 22:00: _0.2.5.5_~~
  * ~~20. Mar 2016 - 20:00: _0.2.5.6_~~
- * 20. Mar 2016 - 22:00: _0.2.5.7_
+ * ~~20. Mar 2016 - 22:00: _0.2.5.7_~~
+ * 22. Mar 2016 - 21:00: _0.2.5.8_
 
 
 ## Compatibility
 * Device compatibility: Minimum API 16 (Jelly Bean [4.1 - 4.3], KitKat [4.4], Lollipop [5.0 - 5.1], Marshmallow [6.0])
  * Tested with 19 and 22.
-* Librepilot compatibility: 15.09 and LP76 branch (set this on the settings dialog)
+* Librepilot compatibility: **15.09 and LP76 branch**, NOT NEXT! (set this on the settings dialog)
 
 ## Features
 
@@ -89,8 +90,6 @@ _**This program is free software: you can redistribute it and/or modify it under
 
 ### PID Tuning
 
-* Uploaded PID are not persistent and will be lost after the FC reboots.
-
 It loads always the currently selected Bank. Bank number is indicated to the lower right.
 
 After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
@@ -98,6 +97,7 @@ After changing the bank via flightmode, you have to press the download button to
 You can only change numbers if you unlock the row via the lock-button. At the moment you cannot enter numbers directly via soft-keyboard (will come). The sliders are set to "slow motion", which means that you can either grab the slider and slide it fast, or tap on the far ends to make minimal changes.
 
 Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
+Tap the Save Button to make the PID persistent. It will save the currently uploaded values and disregard any local changes.
 
 ***
 
