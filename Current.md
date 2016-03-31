@@ -21,7 +21,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 ## Compatibility
 * Device compatibility: Minimum API 16 (Jelly Bean [4.1 - 4.3], KitKat [4.4], Lollipop [5.0 - 5.1], Marshmallow [6.0])
  * Tested with 19 and 22.
-* Librepilot compatibility: **15.09 and LP76 branch**, NOT NEXT! (set this on the settings dialog)
+* Librepilot compatibility: **15.09 per default and any other release per custom UAVO file (see *Settings*)
 
 ## Features
 
@@ -43,10 +43,10 @@ _**This program is free software: you can redistribute it and/or modify it under
 * If nothing happens, reconnect the cable.
 
 ### Health panel with additional information regarding battery state, flight mode and altitude
-* Tap "Capacity" to set a battery capacity. This is saved to the FC, but not persistent (lost after reboot).
-* Tap "Cells" to set battery cells. This is saved to the FC, but not persistent (lost after reboot).
-* Tap "Altitude" to set Altitude offset. [~~(#11)~~](https://github.com/MarcProe/lp2go/issues/11)
-* Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algorithms before you use them. Some are experimental.** [#22](https://github.com/MarcProe/lp2go/issues/22) [#23](https://github.com/MarcProe/lp2go/issues/23)
+* Tap "Capacity" to set a battery capacity. This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
+* Tap "Cells" to set battery cells. This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
+* Tap "Altitude" to set Altitude offset.
+* Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algorithms before you use them.** This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
 
 ### Current GPS Position on google map
 * Map shows last 5 positions of UAV.
@@ -73,7 +73,7 @@ It loads always the currently selected Bank. Bank number is indicated to the low
 
 After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
 
-You can only change numbers if you unlock the row via the lock-button. At the moment you cannot enter numbers directly via soft-keyboard (will come). The sliders are set to "slow motion", which means that you can either grab the slider and slide it fast, or tap on the far ends to make minimal changes.
+To change a nmuber, tap on it. A popup will apear where you can change it via slider, buttons or direct entry.
 
 Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
 Tap the Save Button to make the PID persistent. It will save the currently uploaded values and disregard any local changes.
