@@ -15,7 +15,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 ## Code
 * Milestone: [0.2.5_α](https://github.com/MarcProe/lp2go/milestones/0.2.5_%CE%B1)
 * Playstore Releases: 
- * **_31.03.2016 21:58 0.2.5.16_**
+ * **_01.04.2016 22:47 0.2.5.17_**
 
 
 ## Compatibility
