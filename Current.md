@@ -85,7 +85,7 @@ Tap the Save Button to make the PID persistent. It will save the currently uploa
 * With UAVO Source you can select a different Librepilot release. At the moment the 15.09 release UAVO's are shipped.
 * Loading new USVO files is only needed if you are using a self compiled version of Librepilot!
 * To load new UAVO's copy the UAVO file to your device and load it via load button. To clear al custom UAVO's, press the Clear button
-* Some UAVO files for different releases are generated at http://j.mp/lp2gouavo
+* Some UAVO files for different releases are generated at http://j.mp/uavo
 * To generate your own UAVO file, zip all xml files in shared/uavobjectdefinition and use this zipfile. The xml files have to be at the top level of the zip file.
 
 ***
