@@ -48,7 +48,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 * Tap "Altitude" to set Altitude offset.
 * Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algorithms before you use them.** This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
 
-### Current GPS Position on google map
+### Current GPS Position on Google map
 * Map shows last 5 positions of UAV.
 * Marker is rotated according to the GPS heading.
 * The map will always follow the UAV.
@@ -57,6 +57,17 @@ _**This program is free software: you can redistribute it and/or modify it under
 ### List of UAV Objects (basic)
 
 * Just a plain list of objects and names, this is more or less for debugging at the moment. Will be extended to a fancy tree [(#10)](https://github.com/MarcProe/lp2go/issues/10) in later revisions.
+
+### PID Tuning
+
+PID Tuning always loads the PID for the currently selected bank. Bank number is indicated to the lower right.
+
+After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
+
+To change a number, tap on it. A popup will appear where you can change it via slider, buttons or direct entry.
+
+Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
+Tap the Save Button to make the PID persistent. It will save the currently uploaded values and disregard any local changes.
 
 ### Save and share OPL logs
 
@@ -67,16 +78,15 @@ _**This program is free software: you can redistribute it and/or modify it under
 * I tested sharing with GDrive and Telegram Ultra. Telegram changes the filename to something strange, but content is ok.
 * The first size number is the size of the received UAV Objects, the second the size of the logs (UAVO + OPL Header)
 
-### PID Tuning
+### Settings
 
-It loads always the currently selected Bank. Bank number is indicated to the lower right.
-
-After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
-
-To change a nmuber, tap on it. A popup will apear where you can change it via slider, buttons or direct entry.
-
-Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
-Tap the Save Button to make the PID persistent. It will save the currently uploaded values and disregard any local changes.
+* You can set your serial connection type, as described above
+* Colorful PID tuning makes the PID page look funny
+* With UAVO Source you can select a different Librepilot release. At the moment the 15.09 release UAVO's are shipped.
+* Loading new USVO files is only needed if you are using a self compiled version of Librepilot!
+* To load new UAVO's copy the UAVO file to your device and load it via load button. To clear al custom UAVO's, press the Clear button
+* Some UAVO files for different releases are generated at http://j.mp/lp2gouavo
+* To generate your own UAVO file, zip all xml files in shared/uavobjectdefinition and use this zipfile. The xml files have to be at the top level of the zip file.
 
 ***
 
