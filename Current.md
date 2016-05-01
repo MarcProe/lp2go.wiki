@@ -13,9 +13,9 @@ _**This program is free software: you can redistribute it and/or modify it under
 * Be sure to have the latest version installed. You can see the version in the "About" screen. Latest Version is mentioned on this page, under "Code".
 
 ## Code
-* Milestone: [0.2.5_α](https://github.com/MarcProe/lp2go/milestones/0.2.5_%CE%B1)
+* Milestone: [0.2.6_α](https://github.com/MarcProe/lp2go/milestones/0.2.6_%CE%B1)
 * Playstore Releases: 
- * **_01.04.2016 22:47 0.2.5.17_**
+ * **_01.05.2016 22:47 0.2.6.5_**
 
 
 ## Compatibility
@@ -28,6 +28,7 @@ _**This program is free software: you can redistribute it and/or modify it under
 ### Bluetooth connection
 * With this connection, the android device connects directly to a Bluetooth serial telemetry link on the flight controller.
 * Read this article to set up Bluetooth telemetry for your board: [Setup a bluetooth for telemetry](https://librepilot.atlassian.net/wiki/display/LPDOC/Setup+a+bluetooth+for+telemetry)
+* Be sure to use 57600 baud or less.
 
 * Set the connection in the settings dialog. 
 * If you want to use Bluetooth, you have to pair your device with the normal settings of your android phone before you use it. 
@@ -43,10 +44,10 @@ _**This program is free software: you can redistribute it and/or modify it under
 * If nothing happens, reconnect the cable.
 
 ### Health panel with additional information regarding battery state, flight mode and altitude
-* Tap "Capacity" to set a battery capacity. This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
-* Tap "Cells" to set battery cells. This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
+* use the settings symbol (top right) to set the fusion algorithm, the battery capacity and the battery cells (flight battery module needs to be enabled).
+* Changing the fusion algorithm is only possible when disarmed. **Read about the fusion algorithms before you use them.** 
 * Tap "Altitude" to set Altitude offset.
-* Tap the fusion algorithm display to set the fusion algorithm. This is only possible when disarmed. **Read about the fusion algorithms before you use them.** This is saved persistent to the FC if pressing "Save" and uploaded and used without persistance if pressing "Upload".
+
 
 ### Current GPS Position on Google map
 * Map shows last 5 positions of UAV.
@@ -56,17 +57,21 @@ _**This program is free software: you can redistribute it and/or modify it under
 
 ### List of UAV Objects (basic)
 
-* Just a plain list of objects and names, this is more or less for debugging at the moment. Will be extended to a fancy tree [(#10)](https://github.com/MarcProe/lp2go/issues/10) in later revisions.
+* Show all possible UAV Objects. Tapping on an objects opens the detail view and loads the object from the FC.
+* Settings objects can be changed (tap pencil symbol)
+* Use "Upload" to save volatile and "Save" to save persistent. Volatile settings are discard when rebooting the FC.
 
-### PID Tuning
 
-PID Tuning always loads the PID for the currently selected bank. Bank number is indicated to the lower right.
+### PID Tuning and Vertical PID Tuning
 
-After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
+* PID Tuning always loads the PID for the currently selected bank. Bank number is indicated to the lower right.
+* Vertical PID are global and not bank dependent.
 
-To change a number, tap on it. A popup will appear where you can change it via slider, buttons or direct entry.
+* After changing the bank via flightmode, you have to press the download button to get the new PID. Wait for the bank indicator to change and for at least some numbers to become red, then press download. Numbers are red if the currently shown numbers and the numbers on the FC differ. This happens if the bank on the FC changes, and therefore the PID, or if you change numbers locally. If the numbers on all banks are equal, no number will turn red.
 
-Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
+* To change a number, tap on it. A popup will appear where you can change it via slider, buttons or direct entry.
+
+* Tap the Upload Button to send the PID to the FC. After sending, red numbers should turn black again.
 Tap the Save Button to make the PID persistent. It will save the currently uploaded values and disregard any local changes.
 
 ### Save and share OPL logs
